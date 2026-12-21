@@ -25,6 +25,7 @@ public class PomLoginTest extends BaseTest {
     }
 
     @Test
+    //  verifies cart badge updates after adding an item
     public void addBackpackShowsCartBadge() {
         new LoginPage(driver).loginAs("standard_user", "secret_sauce");
 
