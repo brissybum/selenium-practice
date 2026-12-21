@@ -1,0 +1,7 @@
+base\BaseTest.class
+pages\InventoryPage.class
+pages\LoginPage.class
+tests\ElementsTest.class
+tests\WaitTest.class
+tests\LoginTest.class
+tests\PomLoginTest.class
